@@ -1,0 +1,14 @@
+Final model: E2 union + head40 + LinearSVC
+Grouped 5-fold OOF (seed 0): accuracy=0.8374 macro_f1=0.8019
+
+                 precision    recall  f1-score   support
+
+commercial unit      0.959     0.761     0.849      1156
+           flat      0.905     0.922     0.913      3464
+    houseorplot      0.779     0.924     0.845      3047
+     landparcel      0.798     0.728     0.761      1068
+         others      0.736     0.568     0.641      1297
+
+       accuracy                          0.837     10032
+      macro avg      0.835     0.780     0.802     10032
+   weighted avg      0.840     0.837     0.834     10032

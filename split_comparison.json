@@ -1,0 +1,34 @@
+{
+  "v1_random_holdout": {
+    "accuracy": 0.8814,
+    "macro_f1": 0.8636
+  },
+  "final_model": "E2 union + head40 + LinearSVC",
+  "final_grouped_oof_seed0": {
+    "accuracy": 0.8374,
+    "macro_f1": 0.8019
+  },
+  "label_noise_audit": {
+    "confidence_threshold_top10pct": 1.5734877427470493,
+    "total_errors": 1631,
+    "high_confidence_errors": 11,
+    "high_confidence_share_of_errors": 0.0067,
+    "high_confidence_share_of_all": 0.0011
+  },
+  "grouped_cv": {
+    "clean | union + LinearSVC (v1)": {
+      "accuracy_mean": 0.820474,
+      "accuracy_std": 0.013725047384773797,
+      "macro_f1_mean": 0.778726,
+      "macro_f1_std": 0.017786087982304747,
+      "landparcel_recall_mean": 0.6925806666666666
+    },
+    "E2 union + head40 + LinearSVC": {
+      "accuracy_mean": 0.8375206666666667,
+      "accuracy_std": 0.011605234328074723,
+      "macro_f1_mean": 0.801524,
+      "macro_f1_std": 0.014707299839584022,
+      "landparcel_recall_mean": 0.7200306666666666
+    }
+  }
+}
